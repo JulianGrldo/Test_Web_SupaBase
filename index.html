@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oportunidades Laborales - Russell Bedford</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Supabase JS v2 -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+      <div
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <div class="flex items-center gap-4">
+          <img
+            src="https://i.ibb.co/ccQqcHXj/RUSSSELL.png"
+            alt="Logo Russell Bedford"
+            class="h-12 w-auto"
+          />
+          <span class="text-xl font-bold text-azul-oscuro"
+            >Russell Bedford</span
+          >
+        </div>
+        <a href="#formulario" class="btn" id="btn-aplicar">Aplicar Ahora</a>
+      </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+      <!-- Hero Section -->
+      <section class="section text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-4">
+          ¡Aplica a nuestras vacantes y
+          <span class="text-naranja">conviértete en tu mejor versión!</span>
+        </h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+          Somos una firma con más de 35 años de experiencia, buscando talento
+          apasionado que quiera crecer con nosotros. Descubre todo lo que
+          tenemos para ofrecerte.
+        </p>
+      </section>
+
+      <!-- Historia de la Firma -->
+      <section class="section flex flex-col items-center">
+        <h3 class="text-3xl font-bold text-center mb-10 underline-anim">
+          Nuestra Historia: 35 Años de Pasión
+        </h3>
+          <img
+            src="https://i.ibb.co/xKpt2YRY/35-a-os-tracyectoria-1.png"
+            alt="Historia de la firma Russell Bedford"
+            class="rounded-xl shadow-lg w-full max-w-5xl h-auto object-contain"
+            style="margin-bottom: 2rem;"
+        />
+      </section>
+
+      <!-- Video Central Russell Bedford en el mundo -->
+      <section class="w-full flex justify-center items-center my-12">
+        <div
+          class="w-full max-w-6xl relative rounded-xl overflow-hidden shadow-lg"
+        >
+          <video
+            class="elementor-background-video-hosted w-full h-auto object-cover"
+            autoplay
+            muted
+            playsinline
+            loop
+            src="https://russellbedford.com.co/wp-content/uploads/2022/02/RBF-Video-cifras.mp4"
+            style="aspect-ratio: 16/9; background: #001871; max-height: 350px"
+          ></video>
+          <div
+            class="absolute inset-0 flex items-center justify-center text-white px-2 md:px-4"
+          >
+            <div
+              class="w-full flex flex-col justify-center items-center"
+              style="background: rgba(0, 24, 113, 0.35); padding: 2.5rem 0"
+            >
+              <h2
+                class="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-bold mb-2 md:mb-4 drop-shadow-lg text-center text-white"
+                style="
+                  font-family: 'Inter', 'Montserrat', Arial, sans-serif;
+                  text-shadow: 2px 2px 8px #001871;
+                "
+              >
+                Russell Bedford en el mundo
+              </h2>
+              <div
+                class="w-16 sm:w-20 md:w-32 h-2 rounded-full bg-gradient-to-r from-blue-900 via-turquesa to-naranja mb-4 md:mb-8"
+              ></div>
+              <div
+                class="grid grid-cols-2 md:grid-cols-4 gap-y-2 gap-x-6 md:gap-x-12 lg:gap-x-24 w-full max-w-3xl mx-auto mb-2 md:mb-4"
+              >
+                <div class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold"
+                    >+393</span
+                  >
+                  <span class="text-sm sm:text-base md:text-2xl italic"
+                    >Oficinas</span
+                  >
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold"
+                    >+106</span
+                  >
+                  <span class="text-sm sm:text-base md:text-2xl italic"
+                    >Países</span
+                  >
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold"
+                    >+700</span
+                  >
+                  <span class="text-sm sm:text-base md:text-2xl italic"
+                    >Socios</span
+                  >
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold"
+                    >+10.618</span
+                  >
+                  <span class="text-sm sm:text-base md:text-2xl italic"
+                    >Empleados</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Beneficios -->
+      <section class="section" id="beneficios">
+        <div class="w-full flex justify-center items-center">
+          <h3 class="text-3xl font-bold text-center mb-10 underline-anim fade-in">
+            Beneficios de Trabajar con Nosotros
+          </h3>
+        </div>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 justify-items-center"
+        >
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">💵</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Salario Competitivo
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🌤️</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Excelente clima laboral
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🗓️</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Último viernes del mes corto
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🏠</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Trabajo en casa
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🎓</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Capacitaciones y desarrollo
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🚀</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Plan de carrera interno
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🎉</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Día del cumpleaños libre
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">💰</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Comisiones por referidos
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">✈️</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Viajes por antigüedad
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">👂🧘</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Centro de escucha
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🎁💳</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Convenios y descuentos
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🏦</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Convenios con entidades financieras
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🛡️🩺</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Emi - Póliza Salud - Póliza de Vida
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">🚗</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Póliza Vehículo
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">📈</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Incremento salario por antigüedad
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center justify-center beneficio-card"
+            style="opacity: 0"
+          >
+            <div class="w-full flex flex-col items-center justify-center underline-anim fade-in">
+              <span class="text-5xl mb-3">❤️</span>
+              <p class="font-semibold text-gray-700 text-center px-2">
+                Red amor de Confama
+              </p>
+            </div>
+          </div>          
+        </div>
+      </section>
+
+      <!-- Vacantes Disponibles -->
+      <section class="section">
+        <h3 class="text-3xl font-bold text-center mb-10">
+          <span class="underline-anim fade-in">Vacantes Disponibles</span>
+        </h3>
+        <div
+          class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto justify-items-center items-center"
+          id="vacantes-container"
+        >
+          <div
+            class="rounded-xl overflow-hidden shadow-lg bg-white flex flex-col items-center lift-on-hover cursor-pointer vacante-card"
+            onclick="document.getElementById('formulario').scrollIntoView({behavior: 'smooth'})"
+          >
+            <img
+              src="https://i.ibb.co/84tBp527/vacante-Contb.png"
+              alt="Analista de Servicios Contables"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+          <div
+            class="rounded-xl overflow-hidden shadow-lg bg-white flex flex-col items-center lift-on-hover cursor-pointer vacante-card"
+            onclick="document.getElementById('formulario').scrollIntoView({behavior: 'smooth'})"
+          >
+            <img
+              src="https://i.ibb.co/GfSLXRyk/vacante-RF.png"
+              alt="Senior de Auditoría y Revisoría Fiscal"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+
+          <div
+            class="rounded-xl overflow-hidden shadow-lg bg-white flex flex-col items-center lift-on-hover cursor-pointer vacante-card"
+            onclick="document.getElementById('formulario').scrollIntoView({behavior: 'smooth'})"
+          >
+            <img
+              src="https://i.ibb.co/XfD6JhNW/vacante-legal.png"
+              alt="Asistente de servicios legales"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+          <div
+            class="rounded-xl overflow-hidden shadow-lg bg-white flex flex-col items-center lift-on-hover cursor-pointer vacante-card"
+            onclick="document.getElementById('formulario').scrollIntoView({behavior: 'smooth'})"
+          >
+            <img
+              src="https://i.ibb.co/5WVR4JNY/vacante-legal2.png"
+              alt="Senior de servicios legales comercial"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+          <div
+            class="rounded-xl overflow-hidden shadow-lg bg-white flex flex-col items-center lift-on-hover cursor-pointer vacante-card"
+            onclick="document.getElementById('formulario').scrollIntoView({behavior: 'smooth'})"
+          >
+            <img
+              src="https://i.ibb.co/Z67b6rH3/vacante-RF-2.png"
+              alt="Asistente de Auditoría y Revisoría Fiscal"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+          <div
+            class="rounded-xl overflow-hidden shadow-lg bg-white flex flex-col items-center lift-on-hover cursor-pointer vacante-card"
+            onclick="document.getElementById('formulario').scrollIntoView({behavior: 'smooth'})"
+          >
+            <img
+              src="https://i.ibb.co/hFJsLw4D/vacante-Analista-Datos.png"
+              alt="Analista de Datos"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Formulario de Aplicación -->
+      <section id="formulario" class="section bg-azul-oscuro text-white">
+        <div class="max-w-2xl mx-auto text-center">
+          <h3 class="text-3xl font-bold mb-2 underline-anim fade-in">¿Te interesa?</h3>
+          <p class="mb-8">
+            Completa el formulario y nos pondremos en contacto contigo.
+          </p>
+        </div>
+        <form
+          id="application-form"
+          class="max-w-2xl mx-auto"
+        >
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <div>
+              <label for="nombre" class="block mb-2 font-semibold"
+                >Nombre Completo</label
+              >
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                class="w-full p-3 rounded-lg bg-white/20 placeholder-white/70 border-2 border-transparent focus:border-white focus:outline-none transition"
+                placeholder="Tu nombre"
+                required
+              />
+            </div>
+            <div>
+              <label for="cedula" class="block mb-2 font-semibold"
+                >Cédula</label
+              >
+              <input
+                type="text"
+                id="cedula"
+                name="cedula"
+                class="w-full p-3 rounded-lg bg-white/20 placeholder-white/70 border-2 border-transparent focus:border-white focus:outline-none transition"
+                placeholder="Tu número de documento"
+                required
+              />
+            </div>
+            <div>
+              <label for="celular" class="block mb-2 font-semibold"
+                >Celular</label
+              >
+              <input
+                type="tel"
+                id="celular"
+                name="celular"
+                class="w-full p-3 rounded-lg bg-white/20 placeholder-white/70 border-2 border-transparent focus:border-white focus:outline-none transition"
+                placeholder="Tu número de celular"
+                required
+              />
+            </div>
+            <div>
+              <label for="email" class="block mb-2 font-semibold"
+                >Correo Electrónico</label
+              >
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="w-full p-3 rounded-lg bg-white/20 placeholder-white/70 border-2 border-transparent focus:border-white focus:outline-none transition"
+                placeholder="Tu correo electrónico"
+                required
+              />
+            </div>
+            <div>
+              <label for="cargo" class="block mb-2 font-semibold"
+                >Cargo al que aplicas</label
+              >
+              <select
+                id="cargo"
+                name="cargo"
+                class="w-full p-3 rounded-lg bg-white/20 border-2 border-transparent focus:border-naranja focus:outline-none transition"
+                required
+              >
+                <option value="">Selecciona un cargo</option>
+                <option value="Senior de Auditoría y Revisoría Fiscal">
+                  Senior de Auditoría y Revisoría Fiscal
+                </option>
+                <option value="Senior Servicios Legal Comercial">
+                  Senior Servicios Legal Comercial
+                </option>
+                <option value="Asistente Servicios Legales">
+                  Asistente Servicios Legales
+                </option>
+                <option value="Asistente de Auditoría y Revisoría Fiscal">
+                  Asistente de Auditoría y Revisoría Fiscal
+                </option>
+                <option value="Analista de Servicios Contables">
+                  Analista de Servicios Contables
+                </option>
+                <option value="Analista de Datos">Analista de Datos</option>
+              </select>
+            </div>
+          </div>
+          <div class="mb-6">
+            <label for="cv" class="block mb-2 font-semibold"
+              >Hoja de Vida (PDF, Word)</label
+            >
+            <input
+              type="file"
+              id="cv"
+              name="cv"
+              class="w-full p-3 rounded-lg bg-white/20 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-naranja file:text-white hover:file:bg-turquesa"
+              accept=".pdf,.doc,.docx"
+              required
+            />
+          </div>
+
+          <div class="mb-6">
+            <div class="flex items-start">
+              <input
+                id="autorizacion"
+                type="checkbox"
+                value=""
+                class="w-5 h-5 mt-1 rounded text-naranja bg-gray-700 border-gray-600 focus:ring-naranja"
+                required
+                onclick="mostrarModalTratamiento(event)"
+              />
+              <label
+                for="autorizacion"
+                class="ml-3 text-sm font-medium cursor-pointer"
+                >Autorizo el tratamiento de mis datos personales de acuerdo con
+                la
+                <span class="text-azul-claro hover:underline"
+                  id="link-politica"
+                  style="cursor:pointer;"
+                  >política de tratamiento de datos</span
+                >
+                de la compañía.</label
+              >
+            </div>
+            <!-- Modal Tratamiento de Datos -->
+            <div
+              id="modal-tratamiento"
+              style="
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100vw;
+                height: 100vh;
+                background: rgba(0, 24, 113, 0.7);
+                z-index: 99999;
+                justify-content: center;
+                align-items: center;
+              "
+            >
+              <div
+                style="
+                  background: white;
+                  max-width: 90vw;
+                  max-height: 80vh;
+                  overflow-y: auto;
+                  border-radius: 1rem;
+                  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+                  padding: 2rem;
+                  text-align: center;
+                  position: relative;
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                  "
+                >
+                  <img
+                    src="https://i.ibb.co/ccQqcHXj/RUSSSELL.png"
+                    alt="Logo Russell Bedford"
+                    style="height: 60px; margin-bottom: 1rem"
+                  />
+                  <h2
+                    style="
+                      color: #001871;
+                      font-size: 1.7rem;
+                      font-weight: bold;
+                      margin-bottom: 1rem;
+                      text-align: center;
+                    "
+                  >
+                    Política de Tratamiento de Datos Personales
+                  </h2>
+                </div>
+                <div
+                  style="
+                    color: #222;
+                    font-size: 1rem;
+                    margin-bottom: 2rem;
+                    text-align: justify;
+                  "
+                >
+                  <section style="margin-bottom: 1.5rem">
+                    <p style="text-align: center">
+                      <strong>Autorización y Finalidad</strong>
+                    </p>
+                    <p>
+                      Al aceptar la política de tratamiento de datos, y en el
+                      marco de la ley 1581 de 2012 y el Decreto reglamentario
+                      1377 de 2013, autorizo de manera voluntaria, previa,
+                      explícita, informada e inequívoca a
+                      <strong>RUSSELL BEDFORD GCT S.A.S.</strong> para tratar
+                      mis datos personales, es decir, para recolectar,
+                      transferir, almacenar, usar, circular, suprimir,
+                      compartir, actualizar y transmitirlos conforme a las
+                      finalidades establecidas en la Política de Tratamiento de
+                      Datos Personales prescrita por RUSSELL BEDFORD GCT S.A.S
+                      la cual se encuentra publicada en la página web
+                      <a
+                        href="https://www.russellbedfordgct.com"
+                        target="_blank"
+                        >www.russellbedfordgct.com</a
+                      >
+                      y en especial para:
+                    </p>
+                    <ol style="margin: 1rem 0 1rem 1.5rem; text-align: left">
+                      <li>
+                        Desarrollar el objeto social de RUSSELL BEDFORD GCT
+                        S.A.S. conforme a sus estatutos sociales, para cumplir
+                        todas las normas políticas y procedimientos en materia
+                        de selección de personal y reclutamiento de personal.
+                      </li>
+                      <li>
+                        Compartir su hoja de vida y datos laborales con clientes
+                        o proveedores de RUSSELL BEDFORD GCT S.A.S en caso de no
+                        ser seleccionado.
+                      </li>
+                      <li>
+                        Consultar en centrales de información financiera el
+                        comportamiento crediticio para efectos de determinar
+                        riesgos y vulnerabilidad económica al momento de una
+                        eventual contratación.
+                      </li>
+                      <li>
+                        Para verificar referencias personales entregadas con
+                        ocasión del proceso de selección.
+                      </li>
+                      <li>
+                        Para ser contactado para la eventual realización de
+                        entrevistas, exámenes médicos y pruebas psicotécnicas.
+                      </li>
+                      <li>
+                        Para permitir y autorizar que RUSSELL BEDFORD GCT S.A.S.
+                        acceda y verifique información académica en las
+                        instituciones educativas donde estudié.
+                      </li>
+                      <li>
+                        En cumplimiento de la ley 1581 de 2012, y el decreto
+                        reglamentario 1377 de 2013, en lo relativo al
+                        tratamiento de datos personales sensibles, autorizo a
+                        RUSSELL BEDFORD GCT S.A.S. para que verifique, solicite
+                        y/o consulte en las listas restrictivas nacionales e
+                        internacionales toda la información referente a mis
+                        antecedentes judiciales. Adicionalmente, doy fe que
+                        RUSSELL BEDFORD GCT S.A.S., me informó sobre la facultad
+                        que tengo de no autorizar su tratamiento.
+                      </li>
+                    </ol>
+                  </section>
+                  <section style="margin-bottom: 1.5rem">
+                    <p style="text-align: center">
+                      <strong>Datos Sensibles y Menores de Edad</strong>
+                    </p>
+                    <p>
+                      Así mismo declaro que he sido informado por RUSSELL
+                      BEDFORD GCT S.A.S. que es de carácter facultativo
+                      responder a preguntas que versen sobre datos sensibles o
+                      sobre menores de edad. Se entiende por datos sensibles
+                      aquellos que afectan la intimidad del Titular o cuyo uso
+                      indebido puede generar discriminación, por ejemplo, la
+                      orientación política, las convicciones religiosas o
+                      filosóficas, de derechos humanos, así como los datos
+                      relativos a la salud, a la vida sexual y los datos
+                      biométricos.
+                    </p>
+                  </section>
+                  <section style="margin-bottom: 1.5rem">
+                    <p style="text-align: center">
+                      <strong>Derechos del Titular</strong>
+                    </p>
+                    <p>
+                      Mis derechos como titular de los datos personales son los
+                      previstos en la Constitución y la ley. Fui advertido sobre
+                      el derecho que tengo a conocer, actualizar, rectificar y
+                      suprimir mi información personal, así como el derecho a
+                      revocar el consentimiento otorgado para el tratamiento de
+                      datos personales.
+                    </p>
+                  </section>
+                  <section style="margin-bottom: 1.5rem">
+                    <p style="text-align: center">
+                      <strong>Canales de Comunicación</strong>
+                    </p>
+                    <p>
+                      Soy consciente que mis derechos pueden ser ejercidos a
+                      través de los canales gratuitos de comunicación dispuestos
+                      por RUSSELL BEDFORD GCT S.A.S. y observando el
+                      procedimiento estipulado en la Política de Tratamiento de
+                      Datos Personales. Los canales de comunicación para ejercer
+                      mis derechos son:
+                    </p>
+                    <ul style="margin-left: 1.5rem; text-align: left">
+                      <li>
+                        Correo electrónico:
+                        <a href="mailto:info@gctasociados.com"
+                          >info@gctasociados.com</a
+                        >
+                      </li>
+                      <li>
+                        Formulario web en la página
+                        <a
+                          href="https://www.russellbedfordgct.com"
+                          target="_blank"
+                          >www.russellbedfordgct.com</a
+                        >
+                      </li>
+                    </ul>
+                  </section>
+                  <section style="margin-bottom: 1.5rem">
+                    <p style="text-align: center">
+                      <strong>Confidencialidad y Modificaciones</strong>
+                    </p>
+                    <p>
+                      Fui informado del deber que le asiste a RUSSELL BEDFORD
+                      GCT S.A.S. de garantizar la confidencialidad, libertad,
+                      seguridad, veracidad, transparencia, acceso y circulación
+                      restringida de mis datos, también que RUSSELL BEDFORD GCT
+                      S.A.S. se reserva el derecho de modificar su Política de
+                      Tratamiento de Datos Personales en cualquier momento,
+                      circunstancia que será informada y publicada oportunamente
+                      en la página web
+                      <a href="https://www.gctasociados.com" target="_blank"
+                        >www.gctasociados.com</a
+                      >
+                    </p>
+                  </section>
+                  <section style="margin-bottom: 1.5rem">
+                    <p style="text-align: center">
+                      <strong>Encargados del Tratamiento</strong>
+                    </p>
+                    <p>
+                      Por último, autorizo para que RUSSELL BEDFORD GCT S.A.S.
+                      como responsable de Tratamiento encargue dicho tratamiento
+                      a PROFIT Inteligencia Financiera S.A.S y a GLT Gestión
+                      Legal y Tributaria S.A.S.
+                    </p>
+                  </section>
+                  <section>
+                    <p style="text-align: center">
+                      <strong>Información de Contacto</strong>
+                    </p>
+                    <p>
+                      Para más información sobre el tratamiento de datos
+                      personales puede comunicarse en Medellín al número
+                      telefónico <strong>4448883</strong> o al correo
+                      electrónico
+                      <a href="mailto:info@gctasociados.com"
+                        >info@gctasociados.com</a
+                      >.
+                    </p>
+                  </section>
+                </div>
+                <button
+                  id="btn-aceptar-modal"
+                  style="
+                    background: #001871;
+                    color: white;
+                    font-weight: bold;
+                    padding: 0.75rem 2rem;
+                    border-radius: 0.5rem;
+                    border: none;
+                    font-size: 1rem;
+                    cursor: pointer;
+                    margin: 0 auto;
+                    display: block;
+                  "
+                >
+                  Aceptar
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <button
+              type="submit"
+              class="bg-naranja text-white font-bold py-3 px-8 rounded-lg text-lg hover:opacity-90 transition-opacity w-full md:w-auto"
+            >
+              ¡Quiero postularme!
+            </button>
+          </div>
+        </form>
+        <!-- El mensaje de éxito solo se muestra tras el envío, no ocultes el formulario por JS -->
+        <div
+          id="success-message"
+          class="hidden mt-6 flex flex-col items-center justify-center bg-white border-2 border-azul-oscuro p-8 rounded-xl shadow-lg"
+        >
+          <img
+            src="https://i.ibb.co/ccQqcHXj/RUSSSELL.png"
+            alt="Logo Russell Bedford"
+            class="h-16 mb-4"
+          />
+          <h4 class="text-2xl font-bold text-azul-oscuro mb-2">
+            ¡Envío exitoso!
+          </h4>
+          <p class="text-lg text-gray-700 mb-2">
+            Gracias por tu interés en Russell Bedford.
+          </p>
+          <p class="font-semibold text-morado">
+            Hemos recibido tu información correctamente.<br />Pronto nos
+            pondremos en contacto contigo.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Easter Egg Message -->
+    <div
+      id="easteregg-message"
+      style="
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        border: 2px solid #001871;
+        color: #001871;
+        font-size: 2rem;
+        font-weight: bold;
+        padding: 2rem 3rem;
+        border-radius: 1rem;
+        z-index: 9999;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+        text-align: center;
+      "
+    >
+      VALE ❤️
+    </div>
+    <footer class="text-white text-center p-6 mt-12">
+      <p>&copy; 2025 Russell Bedford. Todos los derechos reservados.</p>
+    </footer>
+    <div class="text-center mt-8">
+      <a href="visualizador.html" class="bg-azul-oscuro text-white font-bold py-2 px-6 rounded-lg text-lg hover:opacity-90 transition-opacity inline-block">Ver postulaciones en tiempo real</a>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
