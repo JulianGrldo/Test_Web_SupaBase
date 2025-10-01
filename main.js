@@ -107,10 +107,10 @@ style.innerHTML = `
 document.head.appendChild(style);
 
 
-import { createClient } from '@supabase/supabase-js';
+// Inicialización de Supabase usando la versión UMD incluida en index.html
 const supabaseUrl = 'https://sfpgjkqczjfcekqopylw.supabase.co';
-const supabaseKey = 'TU_CLAVE_ANONIMA_AQUI'; // Reemplaza por tu clave anónima
-const supabase = createClient(supabaseUrl, supabaseKey);
+const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNmcGdqa3FjempmY2VrcW9weWx3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTkzMjQxNzEsImV4cCI6MjA3NDkwMDE3MX0.d1Hh24ZXSv8Dnl-sOSBdDK8oVGXnwe3H2AP80m-BCEI';
+const supabase = window.supabase.createClient(supabaseUrl, supabaseKey);
 
 document.getElementById('application-form').addEventListener('submit', async function(event) {
         event.preventDefault();
